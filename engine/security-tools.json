@@ -68,16 +68,16 @@
       "license": "LGPL-2.1-or-later",
       "homepage": "https://github.com/semgrep/semgrep",
       "pypi": "semgrep",
-      "version": "1.184.0",
-      "released": "2026-11-05"
+      "version": "1.185.0",
+      "released": "2026-11-10"
     },
     "ruff": {
       "license": "MIT",
       "homepage": "https://github.com/astral-sh/ruff",
       "pypi": "ruff",
       "binary": "ruff",
-      "version": "0.17.4",
-      "released": "2026-11-05",
+      "version": "0.17.5",
+      "released": "2026-11-12",
       "purpose": "quality"
     },
     "lizard": {
@@ -85,8 +85,8 @@
       "homepage": "https://github.com/terryyin/lizard",
       "pypi": "lizard",
       "binary": "lizard",
-      "version": "1.25.1",
-      "released": "2026-11-07",
+      "version": "1.26.1",
+      "released": "2026-11-16",
       "purpose": "quality"
     },
     "biome": {
@@ -94,8 +94,8 @@
       "homepage": "https://github.com/biomejs/biome",
       "npm": "@biomejs/biome",
       "binary": "biome",
-      "version": "2.6.6",
-      "released": "2026-11-06",
+      "version": "2.6.8",
+      "released": "2026-11-15",
       "purpose": "quality"
     },
     "jscpd": {
@@ -112,8 +112,8 @@
     {
       "package": "@openai/codex",
       "license": "Apache-2.0",
-      "version": "0.167.0",
-      "released": "2026-11-06",
+      "version": "0.169.0",
+      "released": "2026-11-13",
       "files": [
         "engine/Dockerfile",
         "backend/Dockerfile",
@@ -123,8 +123,8 @@
     {
       "package": "@anthropic-ai/claude-code",
       "license": "Proprietary (installed on the user machine, never redistributed)",
-      "version": "2.1.319",
-      "released": "2026-11-06",
+      "version": "2.1.325",
+      "released": "2026-11-13",
       "files": [
         "engine/Dockerfile",
         "backend/Dockerfile",
