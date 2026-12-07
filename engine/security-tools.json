@@ -68,16 +68,16 @@
       "license": "LGPL-2.1-or-later",
       "homepage": "https://github.com/semgrep/semgrep",
       "pypi": "semgrep",
-      "version": "1.185.0",
-      "released": "2026-11-10"
+      "version": "1.186.0",
+      "released": "2026-11-18"
     },
     "ruff": {
       "license": "MIT",
       "homepage": "https://github.com/astral-sh/ruff",
       "pypi": "ruff",
       "binary": "ruff",
-      "version": "0.17.5",
-      "released": "2026-11-12",
+      "version": "0.17.6",
+      "released": "2026-11-19",
       "purpose": "quality"
     },
     "lizard": {
@@ -112,8 +112,8 @@
     {
       "package": "@openai/codex",
       "license": "Apache-2.0",
-      "version": "0.169.0",
-      "released": "2026-11-13",
+      "version": "0.171.0",
+      "released": "2026-11-20",
       "files": [
         "engine/Dockerfile",
         "backend/Dockerfile",
@@ -123,8 +123,8 @@
     {
       "package": "@anthropic-ai/claude-code",
       "license": "Proprietary (installed on the user machine, never redistributed)",
-      "version": "2.1.325",
-      "released": "2026-11-13",
+      "version": "2.1.330",
+      "released": "2026-11-20",
       "files": [
         "engine/Dockerfile",
         "backend/Dockerfile",
@@ -135,8 +135,8 @@
     {
       "package": "npm",
       "license": "Artistic-2.0",
-      "version": "12.2.2",
-      "released": "2026-11-04",
+      "version": "12.2.3",
+      "released": "2026-11-18",
       "files": [
         "engine/Dockerfile",
         "engine/tests/test_security_hardening.py"
